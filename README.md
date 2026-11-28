@@ -113,6 +113,74 @@ python3 alto_agent.py tools     # list Cotlet.dev tools
 python3 alto_agent.py serve     # start the stdio MCP server (same as no argument)
 ```
 
+## What you can ask your AI to do in Alto
+
+These are real jobs Alto users asked about. Cotlet lets ChatGPT, Claude or any MCP client do them in your own signed-in Alto account.
+
+### Enquiries and viewings
+
+#### Can AI handle my applicant enquiries and book viewings in Alto without text tennis?
+
+Yes. With Cotlet, ChatGPT or Claude reads today's new enquiries in your signed-in Alto account, matches each to its property, checks the diary and drafts a reply with two viewing slots. Nothing is sent or booked until you say yes.
+
+Ask your agent: "List today's new applicant enquiries in Alto, match each to the property and draft a reply with two viewing slots from the diary. Send nothing yet."
+
+As an API endpoint: Yes. Save the enquiry check as an endpoint in Cotlet and call it every morning from n8n, Make or Zapier to get the drafts in one list.
+
+#### Can ChatGPT or Claude put a let property back to let in Alto and list the applicants who match?
+
+Yes. Alto lets you make a let property available to let again. With Cotlet, your agent does those steps in your signed-in account and lists matching applicants from the last 90 days. Nothing changes until you say yes.
+
+Ask your agent: "Put the property at 14 Mill Lane back to let in Alto and list applicants from the last 90 days who match it. Show me before you change it."
+
+As an API endpoint: Yes. Save the applicant match as an endpoint in Cotlet and call it from n8n or Make when a tenancy ends.
+
+### Sales progression and vendors
+
+#### Can AI do sales progression updates in Alto and chase solicitors on stalled sales?
+
+Yes. With Cotlet, your agent reads Progressions in your signed-in Alto account, lists sales agreed with no update for 10 days and drafts a chase to each side's solicitor. Nothing is sent until you say yes.
+
+Ask your agent: "Which sales agreed in Alto have no progression update for 10 days? Draft a chase to the buyer's and seller's solicitors for each."
+
+As an API endpoint: Yes. Save the stalled-sales list as an endpoint in Cotlet that takes a number of days, then call it every Monday from n8n, Make or Zapier.
+
+#### Can ChatGPT or Claude write a Friday update for every vendor with a live listing in Alto?
+
+Yes. With Cotlet, your agent reads each live property in your signed-in Alto account, collects this week's viewings, feedback and offers and drafts a short update for each vendor. Nothing is sent until you say yes.
+
+Ask your agent: "Write a short Friday update for every vendor with a live listing: viewings, feedback and offers this week from Alto. Do not send yet."
+
+As an API endpoint: Yes. Save the weekly read as an endpoint in Cotlet and call it every Friday from n8n, Make or Zapier to collect the updates.
+
+### Lettings and compliance
+
+#### Can ChatGPT or Claude list the Alto properties whose gas safety, EICR or EPC expires soon?
+
+Yes. With Cotlet, your agent reads the compliance dates in your signed-in Alto account and lists lettings properties whose gas safety, EICR or EPC expires in the next 60 days, with landlord and tenant. It reads only.
+
+Ask your agent: "List lettings properties in Alto whose gas safety, EICR or EPC expires in the next 60 days, with landlord and tenant."
+
+As an API endpoint: Yes. Save the expiry list as an endpoint in Cotlet and call it monthly from n8n, Make or Zapier to email yourself the list.
+
+#### How do I see which tenancies end soon in Alto and put them in a sheet?
+
+Yes. Alto has a Tenancy Details report. With Cotlet, your agent reads it in your signed-in account and puts every tenancy ending in the next 3 months in a sheet with property, tenant, rent and renewal status.
+
+Ask your agent: "Put every tenancy ending in the next 3 months in a sheet with property, tenant, rent and renewal status from Alto."
+
+As an API endpoint: Yes. Save the report as an endpoint in Cotlet that takes a period, then call it monthly from n8n, Make or Zapier to refresh your sheet.
+
+### Exports and your data
+
+#### Can I get my Alto data into a spreadsheet or Excel without the Alto API?
+
+Yes. The Alto API is for partners who register in its developer portal and get each agency to activate them. With Cotlet, your agent reads tenancies, sales and listings in your own signed-in account and puts them in a sheet or CSV.
+
+Ask your agent: "Read my live sales and lettings listings in Alto and put them in a sheet with address, price, status and negotiator."
+
+As an API endpoint: Yes. Save the read as an endpoint in Cotlet that returns JSON, then send it to Google Sheets from n8n, Make or a script.
+
 ## Questions from Alto users
 
 **Does Alto have an API?**
